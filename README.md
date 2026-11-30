@@ -67,6 +67,8 @@ Based on Kayra by Ramin Assadollahi and the Kayra community, BSD-3-Clause. Chang
 
 ## Bill of Material
 
+[Bill of Material (web page)](https://toolknox.github.io/hawkridge-kayra-3d-printable-humanoid-robot/bill-of-material.html): open in the browser and click straight through to each part.
+
 [Bill of Material (PDF)](docs/Kayra%20Humanoid%20Robot%20-%20Bill%20of%20Material.pdf): every part to buy, with shop links.
 
 ## Documentation download
